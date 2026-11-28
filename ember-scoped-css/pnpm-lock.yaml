@@ -81,7 +81,7 @@ importers:
         version: 17.3.0
       '@vitest/coverage-v8':
         specifier: ^4.1.0
-        version: 4.1.0(990d3e62cd8a70570bf234afba640ddf)
+        version: 4.1.0(aad505a16bf0d89d73494d3abc5a5880)
       babel-plugin-ember-template-compilation:
         specifier: ^3.0.1
         version: 3.0.1
@@ -106,15 +106,21 @@ importers:
       prettier:
         specifier: ^3.6.2
         version: 3.6.2
+      rollup:
+        specifier: ^4.34.9
+        version: 4.34.9
       tsdown:
         specifier: ^0.15.12
         version: 0.15.12(typescript@5.8.2)
       typescript:
         specifier: ^5.2.2
         version: 5.8.2
+      vite:
+        specifier: ^6.2.0
+        version: 6.2.0(e073f8de3e182d5321a4d12661c21c0c)
       vitest:
         specifier: ^4.1.0
-        version: 4.1.0(e073f8de3e182d5321a4d12661c21c0c)
+        version: 4.1.0(6eb7bc358809ea1262ac3907341df2d7)
       webpack:
         specifier: ^5.98.0
         version: 5.98.0
@@ -3623,6 +3629,7 @@ packages:
       '@vitest/ui': 4.1.0
       happy-dom: '*'
       jsdom: '*'
+      vite: ^6.0.0 || ^7.0.0 || ^8.0.0-0
     peerDependenciesMeta:
       '@edge-runtime/vm':
         optional: true
@@ -4758,7 +4765,7 @@ snapshots:
   '@unrs/resolver-binding-win32-x64-msvc@1.11.1':
     optional: true
 
-  '@vitest/coverage-v8@4.1.0(990d3e62cd8a70570bf234afba640ddf)':
+  '@vitest/coverage-v8@4.1.0(aad505a16bf0d89d73494d3abc5a5880)':
     dependencies:
       '@bcoe/v8-coverage': 1.0.2
       '@vitest/utils': 4.1.0
@@ -4770,7 +4777,7 @@ snapshots:
       obug: 2.1.1
       std-env: 4.0.0
       tinyrainbow: 3.1.0
-      vitest: 4.1.0(e073f8de3e182d5321a4d12661c21c0c)
+      vitest: 4.1.0(6eb7bc358809ea1262ac3907341df2d7)
 
   '@vitest/expect@4.1.0':
     dependencies:
@@ -7723,7 +7730,7 @@ snapshots:
       jiti: 2.6.1
       terser: 5.39.0
 
-  vitest@4.1.0(e073f8de3e182d5321a4d12661c21c0c):
+  vitest@4.1.0(6eb7bc358809ea1262ac3907341df2d7):
     dependencies:
       '@vitest/expect': 4.1.0
       '@vitest/mocker': 4.1.0(3ea0a23b808b7de5930e79ffdf7c3354)
@@ -7748,17 +7755,7 @@ snapshots:
     optionalDependencies:
       '@types/node': 22.13.9
     transitivePeerDependencies:
-      - jiti
-      - less
-      - lightningcss
       - msw
-      - sass
-      - sass-embedded
-      - stylus
-      - sugarss
-      - terser
-      - tsx
-      - yaml
 
   vscode-json-languageservice@4.2.1:
     dependencies:
