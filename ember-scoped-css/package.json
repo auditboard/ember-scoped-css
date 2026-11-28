@@ -29,16 +29,34 @@
     },
     "./__private_do_not_use_are_you_serious__/style-tag": "./src/build/style-tag.js",
     "./babel": {
-      "import": "./src/build/public-exports/babel.js",
-      "require": "./dist/cjs/babel.cjs"
+      "import": {
+        "types": "./src/build/public-exports/babel.d.ts",
+        "default": "./src/build/public-exports/babel.js"
+      },
+      "require": {
+        "types": "./src/build/public-exports/babel.d.cts",
+        "default": "./dist/cjs/babel.cjs"
+      }
     },
     "./rollup": {
-      "import": "./src/build/public-exports/rollup.js",
-      "require": "./dist/cjs/rollup.cjs"
+      "import": {
+        "types": "./src/build/public-exports/rollup.d.ts",
+        "default": "./src/build/public-exports/rollup.js"
+      },
+      "require": {
+        "types": "./src/build/public-exports/rollup.d.cts",
+        "default": "./dist/cjs/rollup.cjs"
+      }
     },
     "./vite": {
-      "import": "./src/build/public-exports/vite.js",
-      "require": "./dist/cjs/vite.cjs"
+      "import": {
+        "types": "./src/build/public-exports/vite.d.ts",
+        "default": "./src/build/public-exports/vite.js"
+      },
+      "require": {
+        "types": "./src/build/public-exports/vite.d.cts",
+        "default": "./dist/cjs/vite.cjs"
+      }
     },
     "./template-registry": {
       "types": "./template-registry.d.ts",
@@ -66,6 +84,7 @@
     "lint:js:fix": "eslint . --fix",
     "lint:prettier:fix": "prettier . -w",
     "lint:prettier": "prettier . -c",
+    "lint:types": "tsc -p type-tests/tsconfig.bundler.json && tsc -p type-tests/tsconfig.nodenext.json",
     "start": "tsdown --watch",
     "test": "vitest"
   },
@@ -103,8 +122,10 @@
     "eslint": "^9.36.0",
     "jscodeshift": "^17.3.0",
     "prettier": "^3.6.2",
+    "rollup": "^4.34.9",
     "tsdown": "^0.15.12",
     "typescript": "^5.2.2",
+    "vite": "^6.2.0",
     "vitest": "^4.1.0",
     "webpack": "^5.98.0"
   },
