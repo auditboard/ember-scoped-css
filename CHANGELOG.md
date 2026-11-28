@@ -1,5 +1,16 @@
 # Changelog
 
+## Release (2026-11-28)
+
+* ember-scoped-css 3.5.3 (patch)
+
+#### :bug: Bug Fix
+* `ember-scoped-css`
+  * [#428](https://github.com/auditboard/ember-scoped-css/pull/428) Add types for the vite, rollup and babel entry points ([@aklkv](https://github.com/aklkv))
+
+#### Committers: 1
+- Alexey Kulakov ([@aklkv](https://github.com/aklkv))
+
 ## Release (2026-09-09)
 
 * ember-scoped-css 3.5.2 (patch)
