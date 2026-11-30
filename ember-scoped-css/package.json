@@ -17,14 +17,13 @@
     "classic-app-support",
     "src",
     "dist",
-    "declarations",
     "addon-main.cjs",
     "template-registry.d.ts",
     "types.d.ts"
   ],
   "exports": {
     ".": {
-      "types": "./declarations/runtime/index.d.ts",
+      "types": "./dist/runtime/index.d.ts",
       "default": "./dist/runtime/index.js"
     },
     "./__private_do_not_use_are_you_serious__/style-tag": "./src/build/style-tag.js",
@@ -67,7 +66,7 @@
       "default": "./src/noop.js"
     },
     "./test-support": {
-      "types": "./declarations/runtime/test-support.d.ts",
+      "types": "./dist/runtime/test-support.d.ts",
       "default": "./dist/runtime/test-support.js"
     },
     "./helpers/scoped-class": {
@@ -78,10 +77,11 @@
   "scripts": {
     "build": "tsdown",
     "prepack": "tsdown",
-    "lint": "concurrently \"pnpm:lint:*(!fix)\" --names \"lint:\"",
+    "lint": "concurrently \"pnpm:lint:*(!fix|package)\" --names \"lint:\" && pnpm lint:package",
     "lint:fix": "concurrently \"pnpm:lint:*:fix\" --names \"fix:\"",
     "lint:js": "eslint .",
     "lint:js:fix": "eslint . --fix",
+    "lint:package": "publint && attw --pack .",
     "lint:prettier:fix": "prettier . -w",
     "lint:prettier": "prettier . -c",
     "lint:types": "tsc -p type-tests/tsconfig.bundler.json && tsc -p type-tests/tsconfig.nodenext.json",
@@ -105,6 +105,7 @@
     "unplugin": "^2.3.10"
   },
   "devDependencies": {
+    "@arethetypeswrong/cli": "^0.18.5",
     "@babel/core": "^7.28.5",
     "@babel/eslint-parser": "^7.26.8",
     "@nullvoxpopuli/eslint-configs": "^5.3.4",
@@ -122,6 +123,7 @@
     "eslint": "^9.36.0",
     "jscodeshift": "^17.3.0",
     "prettier": "^3.6.2",
+    "publint": "^0.3.25",
     "rollup": "^4.34.9",
     "tsdown": "^0.15.12",
     "typescript": "^5.2.2",

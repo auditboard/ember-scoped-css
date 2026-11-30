@@ -1,0 +1,9 @@
+{
+  "profile": "node16",
+  "ignoreRules": ["cjs-resolves-to-esm"],
+  "excludeEntrypoints": [
+    "./addon-main.cjs",
+    "./helpers/scoped-class",
+    "./__private_do_not_use_are_you_serious__/style-tag"
+  ]
+}
