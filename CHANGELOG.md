@@ -1,5 +1,16 @@
 # Changelog
 
+## Release (2026-11-30)
+
+* ember-scoped-css 3.5.4 (patch)
+
+#### :bug: Bug Fix
+* `ember-scoped-css`
+  * [#431](https://github.com/auditboard/ember-scoped-css/pull/431) Point the runtime types at dist and lint the package with publint and attw ([@aklkv](https://github.com/aklkv))
+
+#### Committers: 1
+- Alexey Kulakov ([@aklkv](https://github.com/aklkv))
+
 ## Release (2026-11-28)
 
 * ember-scoped-css 3.5.3 (patch)
