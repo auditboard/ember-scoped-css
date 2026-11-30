@@ -2,8 +2,8 @@
   "solution": {
     "ember-scoped-css": {
       "impact": "patch",
-      "oldVersion": "3.5.2",
-      "newVersion": "3.5.3",
+      "oldVersion": "3.5.3",
+      "newVersion": "3.5.4",
       "tagName": "latest",
       "constraints": [
         {
@@ -17,5 +17,5 @@
       "oldVersion": "2.2.0"
     }
   },
-  "description": "## Release (2026-11-28)\n\n* ember-scoped-css 3.5.3 (patch)\n\n#### :bug: Bug Fix\n* `ember-scoped-css`\n  * [#428](https://github.com/auditboard/ember-scoped-css/pull/428) Add types for the vite, rollup and babel entry points ([@aklkv](https://github.com/aklkv))\n\n#### Committers: 1\n- Alexey Kulakov ([@aklkv](https://github.com/aklkv))\n"
+  "description": "## Release (2026-11-30)\n\n* ember-scoped-css 3.5.4 (patch)\n\n#### :bug: Bug Fix\n* `ember-scoped-css`\n  * [#431](https://github.com/auditboard/ember-scoped-css/pull/431) Point the runtime types at dist and lint the package with publint and attw ([@aklkv](https://github.com/aklkv))\n\n#### Committers: 1\n- Alexey Kulakov ([@aklkv](https://github.com/aklkv))\n"
 }
